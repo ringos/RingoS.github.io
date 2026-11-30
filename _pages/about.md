@@ -12,7 +12,7 @@ redirect_from:
 ---
 <header class="homepage-hero">
   <h1>Sen Yang</h1>
-  <p class="homepage-hero__role">Final-year PhD Candidate at The Chinese University of Hong Kong</p>
+  <p class="homepage-hero__role">LLM Pre-training &amp; Mid-training at Qwen</p>
   <p class="homepage-hero__focus">Natural Language Processing · Large Language Models · LLM Pre-training &amp; Mid-training</p>
   <nav class="homepage-hero__links" aria-label="Profile links">
     <a href="https://scholar.google.com/citations?user=FNq7gCcAAAAJ&amp;hl=en">Google Scholar</a>
@@ -21,9 +21,9 @@ redirect_from:
   </nav>
 </header>
 
-Hi, I am a final-year PhD candidate at The Chinese University of Hong Kong, advised by [Prof. Wai Lam](https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/). My research focuses on **natural language processing** and **large language models**. More recently, I have been working at Qwen on **pre-training and mid-training** of LLMs.
+Hi, I received my PhD from The Chinese University of Hong Kong, where I was advised by [Prof. Wai Lam](https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/). My research focuses on **natural language processing** and **large language models**. More recently, I have been working at Qwen on **pre-training and mid-training** of LLMs.
 
-During my PhD, I have conducted research at **Shanghai AI Lab**, **Tencent AI Lab**, and **Alibaba DAMO Academy**. Prior to starting my PhD, I worked as a research assistant under the supervision of [Prof. Yue Zhang](https://frcchang.github.io/). I received my bachelor’s degree from **Xi’an Jiaotong University**.
+During my PhD, I conducted research at **Shanghai AI Lab**, **Tencent AI Lab**, and **Alibaba DAMO Academy**. Prior to starting my PhD, I worked as a research assistant under the supervision of [Prof. Yue Zhang](https://frcchang.github.io/). I received my bachelor’s degree from **Xi’an Jiaotong University**.
 
 
 ## Research Papers
@@ -36,7 +36,7 @@ During my PhD, I have conducted research at **Shanghai AI Lab**, **Tencent AI La
   <h4>Multi-LLM Collaborative Search for Complex Problem Solving</h4>
   <p class="publication__authors"><strong>Sen Yang</strong>, Yafu Li, Wai Lam, Yu Cheng</p>
   <p class="publication__venue">Findings of ACL 2026</p>
-  <p class="publication__links"><a href="https://arxiv.org/abs/2502.18873">Paper</a></p>
+  <p class="publication__links"><a href="https://aclanthology.org/2026.findings-acl.2115/">Paper</a></p>
 </article>
 
 ### 2025
