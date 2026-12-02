@@ -23,7 +23,7 @@ redirect_from:
 
 Hi, I received my PhD from The Chinese University of Hong Kong, where I was advised by [Prof. Wai Lam](https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/). My research focuses on **natural language processing** and **large language models**. More recently, I have been working at Qwen on **pre-training and mid-training** of LLMs.
 
-During my PhD, I conducted research at **Shanghai AI Lab**, **Tencent AI Lab**, and **Alibaba DAMO Academy**. Prior to starting my PhD, I worked as a research assistant under the supervision of [Prof. Yue Zhang](https://frcchang.github.io/). I received my bachelor’s degree from **Xi’an Jiaotong University**.
+Prior to starting my PhD, I worked as a research assistant under the supervision of [Prof. Yue Zhang](https://frcchang.github.io/). I received my bachelor’s degree from **Xi’an Jiaotong University**.
 
 
 ## Research Papers
