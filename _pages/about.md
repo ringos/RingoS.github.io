@@ -28,8 +28,7 @@ redirect_from:
       </nav>
     </div>
     <figure class="sen-portrait">
-      <img src="{{ profile.photo | relative_url }}" alt="Portrait of {{ profile.name | escape }}" width="96" height="96">
-      <figcaption>Photo by Yiran</figcaption>
+      <img src="{{ profile.photo | relative_url }}" alt="{{ profile.name | escape }} holding a Shiba Inu" width="96" height="96">
     </figure>
   </header>
 
