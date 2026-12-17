@@ -1,0 +1,400 @@
+[
+  {
+    "year": 2026,
+    "title": "Multi-LLM Collaborative Search for Complex Problem Solving",
+    "authors": [
+      "Sen Yang",
+      "Yafu Li",
+      "Wai Lam",
+      "Yu Cheng"
+    ],
+    "venue": "Findings of ACL 2026",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2026.findings-acl.2115/",
+        "label": "Paper"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "title": "The Best of Both Worlds: Combining Parallel and Sequential Inference Scaling via Aggregation Fine-Tuning",
+    "authors": [
+      "Yafu Li",
+      "Zhilin Wang",
+      "Tingchen Fu",
+      "Ganqu Cui",
+      "Sen Yang",
+      "Yu Cheng"
+    ],
+    "venue": "Findings of ACL 2026",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2026.findings-acl.1568/"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "title": "PLAWBENCH: A Rubric-Based Benchmark for Evaluating LLMs in Real-World Legal Practice",
+    "authors": [
+      "Yuzhen Shi",
+      "Huanghai Liu",
+      "Yiran HU",
+      "Song Gaojie",
+      "Xu Xinran",
+      "Yubo Ma",
+      "Tianyi Tang",
+      "Li Zhang",
+      "Qingjing Chen",
+      "Feng Di",
+      "Wenbo Lv",
+      "Weiheng Wu",
+      "Kexin Yang",
+      "Sen Yang",
+      "Wei Wang",
+      "Rongyao Shi",
+      "Qiu Yuanyang",
+      "Yuemeng Qi",
+      "Zhang Jingwen",
+      "Sui Xiaoyu",
+      "Yifan Chen",
+      "Zhang Yi",
+      "An Yang",
+      "Bowen Yu",
+      "Dayiheng Liu",
+      "Junyang Lin",
+      "Weixing Shen",
+      "Bing Zhao",
+      "Charles L. A. Clarke",
+      "HU Wei"
+    ],
+    "venue": "Proceedings of ACL 2026",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2026.acl-long.458/"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "title": "Neuro-Symbolic Integration Brings Causal and Reliable Reasoning Proofs",
+    "authors": [
+      "Sen Yang",
+      "Xin Li",
+      "Leyang Cui",
+      "Lidong Bing",
+      "Wai Lam"
+    ],
+    "venue": "Findings of NAACL 2025",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2025.findings-naacl.317/",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/DAMO-NLP-SG/CaRing",
+        "label": "Code"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "title": "LoGU: Long-form Generation with Uncertainty Expressions",
+    "authors": [
+      "Ruihan Yang",
+      "Caiqi Zhang",
+      "Zhisong Zhang",
+      "Xinting Huang",
+      "Sen Yang",
+      "Nigel Collier",
+      "Dong Yu",
+      "Deqing Yang"
+    ],
+    "venue": "Proceedings of ACL 2025",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2025.acl-long.928/",
+        "label": "Paper"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "title": "Atomic Calibration of LLMs in Long-Form Generations",
+    "authors": [
+      "Caiqi Zhang",
+      "Ruihan Yang",
+      "Zhisong Zhang",
+      "Xinting Huang",
+      "Sen Yang",
+      "Dong Yu",
+      "Nigel Collier"
+    ],
+    "venue": "Findings of IJCNLP & AACL 2025",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2025.findings-ijcnlp.9/",
+        "label": "Paper"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "title": "Not All Preference Pairs Are Created Equal: A Recipe for Annotation-Efficient Iterative Preference Learning",
+    "authors": [
+      "Sen Yang",
+      "Leyang Cui",
+      "Deng Cai",
+      "Xinting Huang",
+      "Shuming Shi",
+      "Wai Lam"
+    ],
+    "venue": "Findings of EMNLP 2024",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2024.findings-emnlp.382/",
+        "label": "Paper"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "title": "SeaLLMs — Large Language Models for Southeast Asia",
+    "authors": [
+      "Xuan-Phi Nguyen*",
+      "Wenxuan Zhang*",
+      "Xin Li*",
+      "Mahani Aljunied*",
+      "Qingyu Tan",
+      "Liying Cheng",
+      "Guanzheng Chen",
+      "Yue Deng",
+      "Sen Yang",
+      "Chaoqun Liu",
+      "Hang Zhang",
+      "Lidong Bing"
+    ],
+    "venue": "Proceedings of ACL 2024: System Demonstrations",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2312.00738",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/DAMO-NLP-SG/SeaLLMs",
+        "label": "Code"
+      },
+      {
+        "url": "https://huggingface.co/SeaLLMs/SeaLLM-13B-Chat",
+        "label": "Demo"
+      }
+    ]
+  },
+  {
+    "year": 2023,
+    "title": "Once Upon a Time in Graph: Relative-Time Pretraining for Complex Temporal Reasoning",
+    "authors": [
+      "Sen Yang",
+      "Xin Li",
+      "Lidong Bing",
+      "Wai Lam"
+    ],
+    "venue": "Proceedings of EMNLP 2023",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2310.14709",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/DAMO-NLP-SG/RemeMo",
+        "label": "Code"
+      },
+      {
+        "url": "https://huggingface.co/DAMO-NLP-SG/rememo-base",
+        "label": "Base checkpoint"
+      },
+      {
+        "url": "https://huggingface.co/DAMO-NLP-SG/rememo-large",
+        "label": "Large checkpoint"
+      }
+    ]
+  },
+  {
+    "year": 2023,
+    "title": "Enhancing Grammatical Error Correction Systems with Explanations",
+    "authors": [
+      "Yuejiao Fei",
+      "Leyang Cui",
+      "Sen Yang",
+      "Wai Lam",
+      "Zhenzhong Lan",
+      "Shuming Shi"
+    ],
+    "venue": "Proceedings of ACL 2023",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2023.acl-long.413/",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/lorafei/Explainable_GEC",
+        "label": "Dataset"
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "title": "Cross-domain Generalization for AMR Parsing",
+    "authors": [
+      "Xuefeng Bai",
+      "Sen Yang",
+      "Leyang Cui",
+      "Linfeng Song",
+      "Yue Zhang"
+    ],
+    "venue": "Proceedings of EMNLP 2022",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2022.emnlp-main.749/",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/goodbai-nlp/AMR-DomainAdaptation",
+        "label": "Code"
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "title": "Do Prompts Solve NLP Tasks Using Natural Language?",
+    "authors": [
+      "Sen Yang*",
+      "Yunchen Zhang*",
+      "Leyang Cui",
+      "Yue Zhang"
+    ],
+    "venue": "arXiv preprint, 2022",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2203.00902",
+        "label": "Paper"
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "title": "Challenges to Open-Domain Constituency Parsing",
+    "authors": [
+      "Sen Yang",
+      "Leyang Cui",
+      "Ruoxi Ning",
+      "Di Wu",
+      "Yue Zhang"
+    ],
+    "venue": "Findings of ACL 2022",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2022.findings-acl.11/",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/RingoS/multi-domain-parsing-analysis",
+        "label": "Data"
+      },
+      {
+        "url": "https://github.com/Nealcly/AnnoCons",
+        "label": "Annotation toolkit"
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "title": "Investigating Non-local Features for Neural Constituency Parsing",
+    "authors": [
+      "Leyang Cui*",
+      "Sen Yang*",
+      "Yue Zhang"
+    ],
+    "venue": "Proceedings of ACL 2022",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2022.acl-long.146/",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/RingoS/nfc-parser",
+        "label": "Code"
+      }
+    ]
+  },
+  {
+    "year": 2021,
+    "title": "Template-Based Named Entity Recognition Using BART",
+    "authors": [
+      "Leyang Cui",
+      "Yu Wu",
+      "Jian Liu",
+      "Sen Yang",
+      "Yue Zhang"
+    ],
+    "venue": "Findings of ACL 2021",
+    "links": [
+      {
+        "url": "https://aclanthology.org/2021.findings-acl.161",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/Nealcly/templateNER",
+        "label": "Code"
+      }
+    ]
+  },
+  {
+    "year": 2020,
+    "title": "Making the Best Use of Review Summary for Sentiment Analysis",
+    "authors": [
+      "Sen Yang*",
+      "Leyang Cui*",
+      "Jun Xie",
+      "Yue Zhang"
+    ],
+    "venue": "Proceedings of COLING 2020",
+    "links": [
+      {
+        "url": "https://www.aclweb.org/anthology/2020.coling-main.15",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/RingoS/sentiment-review-summary",
+        "label": "Code"
+      }
+    ]
+  },
+  {
+    "year": 2020,
+    "title": "What Have We Achieved on Text Summarization?",
+    "authors": [
+      "Dandan Huang*",
+      "Leyang Cui*",
+      "Sen Yang*",
+      "Guangsheng Bao",
+      "Kun Wang",
+      "Jun Xie",
+      "Yue Zhang"
+    ],
+    "venue": "Proceedings of EMNLP 2020",
+    "links": [
+      {
+        "url": "https://www.aclweb.org/anthology/2020.emnlp-main.33",
+        "label": "Paper"
+      },
+      {
+        "url": "https://github.com/hddbang/PolyTope",
+        "label": "Code & Data"
+      }
+    ]
+  }
+]

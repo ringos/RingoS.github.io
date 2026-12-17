@@ -1,0 +1,33 @@
+{
+  "name": "Sen Yang",
+  "role": "LLM Pre-training & Mid-training at Qwen",
+  "photo": "/images/github.jpg",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=FNq7gCcAAAAJ&hl=en"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/RingoS"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:senyang.stu@gmail.com"
+    }
+  ],
+  "bio": [
+    "Hi, I received my PhD from The Chinese University of Hong Kong, where I was advised by <a href=\"https://www.se.cuhk.edu.hk/people/academic-staff/prof-lam-wai/\">Prof. Wai Lam</a>. My research focuses on <strong>natural language processing</strong> and <strong>large language models</strong>. More recently, I have been working at Qwen on <strong>pre-training and mid-training</strong> of LLMs.",
+    "During my PhD, I conducted research at <strong>Shanghai AI Lab</strong>, <strong>Tencent AI Lab</strong>, and <strong>Alibaba DAMO Academy</strong>. Prior to starting my PhD, I worked as a research assistant under the supervision of <a href=\"https://frcchang.github.io/\">Prof. Yue Zhang</a>. I received my bachelor’s degree from <strong>Xi’an Jiaotong University</strong>."
+  ],
+  "review": [
+    "ACL Rolling Review (ARR), regular reviewer",
+    "The Web Conference (WWW) 2027, Research Track",
+    "EMNLP 2023, 2022, 2021",
+    "ACL 2021"
+  ],
+  "teaching": [
+    "SEEM 4630: E-Commerce Data Mining (2023–24 Term 2, 2024–25 Term 2)",
+    "ENGG 1130: Multivariable Calculus for Engineers (2022–23 Term 2)"
+  ]
+}
